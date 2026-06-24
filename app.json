@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Miroir",
+    "slug": "miroir",
+    "scheme": "miroir",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
